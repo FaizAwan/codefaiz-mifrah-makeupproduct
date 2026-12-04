@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lipsticks | LuxeGlow</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-[#FAF8F5] text-[#1C1917]">
+  <header class="bg-white border-b border-[#F5EBE0] sticky top-0 z-40">
+    <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-serif text-[#581C3E] tracking-wide">LuxeGlow</a>
+      <div class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="index.html" class="hover:text-[#B76E79]">Home</a>
+        <a href="shop.html" class="hover:text-[#B76E79]">Shop</a>
+        <a href="lipsticks.html" class="text-[#B76E79]">Lipsticks</a>
+        <a href="videos.html" class="hover:text-[#B76E79]">Videos</a>
+        <a href="cart.html" class="hover:text-[#B76E79]">Cart</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-10">
+    <section class="text-center mb-10">
+      <p class="uppercase tracking-[0.3em] text-xs text-[#B76E79]">Bold & Beautiful</p>
+      <h1 class="text-4xl md:text-5xl font-serif text-[#581C3E] mt-2">Luxury Lipsticks</h1>
+      <p class="text-stone-600 mt-3 max-w-xl mx-auto">Matte, satin, gloss and liquid lip colors with shade swatches to help you find your perfect tone.</p>
+    </section>
+
+    <div class="grid lg:grid-cols-4 gap-8">
+      <aside class="bg-white rounded-2xl p-6 shadow-sm h-fit">
+        <h2 class="font-semibold text-[#581C3E] mb-4">Filters</h2>
+
+        <div class="mb-6">
+          <p class="text-sm font-medium mb-2">Finish</p>
+          <div id="finishFilters" class="flex flex-col gap-2 text-sm"></div>
+        </div>
+
+        <div class="mb-6">
+          <p class="text-sm font-medium mb-2">Max Price (PKR)</p>
+          <input id="priceRange" type="range" min="0" max="10000" step="100" value="10000" class="w-full accent-[#B76E79]" />
+          <p class="text-sm text-stone-600 mt-1">Up to <span id="priceValue">10,000</span></p>
+        </div>
+
+        <button id="resetFilters" class="w-full border border-[#B76E79] text-[#B76E79] rounded-full py-2 text-sm hover:bg-[#FCE7F3] transition">Reset Filters</button>
+      </aside>
+
+      <section class="lg:col-span-3">
+        <div class="flex items-center justify-between mb-6">
+          <p class="text-sm text-stone-600"><span id="resultCount">0</span> lipsticks found</p>
+          <select id="sortSelect" class="border border-stone-300 rounded-full px-4 py-2 text-sm bg-white">
+            <option value="default">Sort: Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+
+        <div id="lipGrid" class="grid sm:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+        <p id="emptyState" class="hidden text-center text-stone-500 py-16">No lipsticks match your filters.</p>
+      </section>
+    </div>
+  </main>
+
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-[#1C1917] text-white px-6 py-3 rounded-full text-sm shadow-lg opacity-0 transition-opacity duration-300 pointer-events-none"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/lipsticks.js"></script>
+</body>
+</html>

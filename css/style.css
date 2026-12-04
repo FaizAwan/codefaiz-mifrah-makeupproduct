@@ -1,0 +1,276 @@
+/* LuxeGlow global styles. Palette: Rose Gold, Plum, Blush, Cream, Espresso, Gold. */
+
+:root {
+  --rose-gold: #b76e79;
+  --plum: #581c3e;
+  --blush: #fce7f3;
+  --champagne: #f5ebe0;
+  --cream: #faf8f5;
+  --espresso: #1c1917;
+  --gold: #d4af37;
+  --white: #ffffff;
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(88, 28, 62, 0.08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Poppins", system-ui, sans-serif;
+  background: var(--cream);
+  color: var(--espresso);
+  line-height: 1.6;
+}
+
+img { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+/* ---------- Header / navigation ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--champagne);
+}
+
+.nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 1.6rem;
+  color: var(--plum);
+  font-weight: 700;
+}
+
+.logo span { color: var(--rose-gold); }
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  font-size: 0.95rem;
+  color: var(--espresso);
+  transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active { color: var(--rose-gold); }
+
+.cart-link {
+  background: var(--espresso);
+  color: var(--white);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+/* ---------- Page layout ---------- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.page-hero {
+  background: linear-gradient(135deg, var(--blush), var(--champagne));
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.page-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.6rem;
+  color: var(--plum);
+}
+
+.page-hero p { color: var(--espresso); opacity: 0.8; margin-top: 8px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 999px;
+  background: var(--espresso);
+  color: var(--white);
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.2s;
+}
+
+.btn:hover { transform: translateY(-2px); background: var(--plum); }
+
+.btn-gold { background: var(--gold); color: var(--espresso); }
+.btn-gold:hover { background: #c19d2b; }
+
+/* ---------- Toolbar (filters) ---------- */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.toolbar select {
+  padding: 10px 14px;
+  border: 1px solid var(--champagne);
+  border-radius: 10px;
+  background: var(--white);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.result-count { color: var(--plum); font-weight: 500; }
+
+/* ---------- Lipsticks page grid and cards ---------- */
+.lip-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.lip-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.lip-card:hover { transform: translateY(-4px); }
+
+.lip-img {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background: linear-gradient(135deg, var(--blush), var(--champagne));
+  overflow: hidden;
+}
+
+.lip-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  background: var(--espresso);
+  color: var(--white);
+}
+
+.badge.out { background: #8a8a8a; }
+
+.lip-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.brand {
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--rose-gold);
+}
+
+.lip-body h3 {
+  font-size: 1.05rem;
+  color: var(--espresso);
+  line-height: 1.35;
+}
+
+.swatches { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.swatch {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--white);
+  box-shadow: 0 0 0 1px var(--champagne);
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.swatch:hover { transform: scale(1.15); }
+
+.swatch.active { box-shadow: 0 0 0 2px var(--gold); }
+
+.price strong { color: var(--plum); font-size: 1.05rem; }
+.price s { color: #9a9a9a; margin-left: 8px; font-size: 0.9rem; }
+
+.btn-add {
+  margin-top: auto;
+  padding: 11px;
+  border: none;
+  border-radius: 10px;
+  background: var(--espresso);
+  color: var(--white);
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-add:hover:not(:disabled) { background: var(--plum); }
+
+.btn-add:disabled { background: #bdbdbd; cursor: not-allowed; }
+
+.empty { text-align: center; color: var(--plum); padding: 40px 0; grid-column: 1 / -1; }
+
+/* ---------- Homepage product / video / banner placeholders ---------- */
+.product-img,
+.video-thumb,
+.banner-img {
+  background: linear-gradient(135deg, var(--blush), var(--champagne));
+  overflow: hidden;
+}
+
+.product-img img,
+.video-thumb img,
+.banner-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--plum);
+  color: var(--blush);
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 0.9rem;
+  margin-top: 60px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 720px) {
+  .nav { flex-direction: column; }
+  .page-hero h1 { font-size: 2rem; }
+  .lip-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+}

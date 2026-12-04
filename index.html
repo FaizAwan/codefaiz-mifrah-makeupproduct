@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxeGlow | Luxury Beauty & Cosmetics</title>
+  <meta name="description" content="LuxeGlow - premium makeup, skincare and shoppable beauty tutorials." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            rose: { DEFAULT: '#B76E79' },
+            plum: { DEFAULT: '#581C3E' },
+            blush: { DEFAULT: '#FCE7F3' },
+            champagne: { DEFAULT: '#F5EBE0' },
+            espresso: { DEFAULT: '#1C1917' },
+            gold: { DEFAULT: '#D4AF37' },
+            cream: { DEFAULT: '#FAF8F5' }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Poppins', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-cream text-espresso font-sans antialiased">
+
+  <!-- Top announcement bar -->
+  <div class="bg-plum text-white text-center text-xs sm:text-sm py-2 px-4">
+    Free delivery on orders above Rs. 3,000 &nbsp;|&nbsp; Use code <span class="font-semibold text-gold">GLOW20</span> for 20% off
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-champagne">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-serif text-2xl font-bold text-plum tracking-wide">LuxeGlow<span class="text-rose">.</span></a>
+
+      <ul class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <li><a href="index.html" class="nav-link" data-nav="home">Home</a></li>
+        <li><a href="shop.html" class="nav-link" data-nav="shop">Shop</a></li>
+        <li><a href="videos.html" class="nav-link" data-nav="videos">Video Hub</a></li>
+        <li><a href="bundles.html" class="nav-link" data-nav="bundles">Bundles</a></li>
+        <li><a href="track.html" class="nav-link" data-nav="track">Track Order</a></li>
+      </ul>
+
+      <div class="flex items-center gap-4">
+        <a href="wishlist.html" class="relative text-espresso hover:text-rose" aria-label="Wishlist">
+          <span class="text-xl">&#9825;</span>
+          <span id="wishlist-count" class="badge hidden">0</span>
+        </a>
+        <a href="cart.html" class="relative text-espresso hover:text-rose" aria-label="Cart">
+          <span class="text-xl">&#128717;</span>
+          <span id="cart-count" class="badge hidden">0</span>
+        </a>
+        <a href="account.html" class="hidden sm:inline text-sm font-medium hover:text-rose">Account</a>
+        <a href="admin.html" class="hidden lg:inline text-xs text-gray-400 hover:text-rose">Admin</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-blush via-champagne to-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
+        <div class="fade-up">
+          <p class="uppercase tracking-[0.3em] text-rose text-xs font-semibold mb-4">New Collection 2025</p>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-plum leading-tight mb-6">
+            Glow Like <span class="italic text-rose">Royalty</span>, Every Day
+          </h1>
+          <p class="text-gray-600 text-lg mb-8 max-w-lg">
+            Premium lipsticks, flawless foundations and skincare that shows your true shade. Shop, watch tutorials and get it delivered to your door.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="shop.html" class="btn-primary">Shop Now</a>
+            <a href="videos.html" class="btn-outline">Watch Tutorials</a>
+          </div>
+          <div class="flex gap-8 mt-10 text-sm">
+            <div><p class="font-serif text-2xl text-plum font-bold">50K+</p><p class="text-gray-500">Happy Customers</p></div>
+            <div><p class="font-serif text-2xl text-plum font-bold">120+</p><p class="text-gray-500">Shades</p></div>
+            <div><p class="font-serif text-2xl text-plum font-bold">4.9</p><p class="text-gray-500">Avg. Rating</p></div>
+          </div>
+        </div>
+        <div class="relative fade-up delay-1">
+          <div class="aspect-[4/5] rounded-[2.5rem] overflow-hidden shadow-2xl bg-gradient-to-tr from-rose to-plum flex items-center justify-center">
+            <div class="text-center text-white p-8">
+              <p class="font-serif text-4xl italic mb-2">The Rose Edit</p>
+              <p class="text-sm tracking-widest uppercase opacity-80">Limited Edition Palette</p>
+              <a href="product.html?id=p1" class="inline-block mt-6 bg-white text-plum px-6 py-3 rounded-full text-sm font-semibold hover:bg-gold hover:text-white transition">Discover</a>
+            </div>
+          </div>
+          <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl p-4 hidden sm:flex items-center gap-3">
+            <span class="text-gold text-2xl">&#9733;</span>
+            <div><p class="text-sm font-semibold">Verified Reviews</p><p class="text-xs text-gray-500">With customer selfies</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+      <div class="text-center mb-10">
+        <p class="uppercase tracking-[0.25em] text-rose text-xs font-semibold">Shop by Category</p>
+        <h2 class="font-serif text-3xl sm:text-4xl text-plum font-bold mt-2">Find Your Perfect Look</h2>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-6 gap-4">
+        <a href="shop.html?category=Face" class="category-card"><span>&#128132;</span>Face</a>
+        <a href="shop.html?category=Eyes" class="category-card"><span>&#128065;</span>Eyes</a>
+        <a href="shop.html?category=Lips" class="category-card"><span>&#128139;</span>Lips</a>
+        <a href="shop.html?category=Nails" class="category-card"><span>&#128133;</span>Nails</a>
+        <a href="shop.html?category=Brushes" class="category-card"><span>&#128396;</span>Brushes</a>
+        <a href="shop.html?category=Skincare" class="category-card"><span>&#10022;</span>Skincare</a>
+      </div>
+    </section>
+
+    <!-- Shoppable reels -->
+    <section class="bg-white py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex items-end justify-between mb-8">
+          <div>
+            <p class="uppercase tracking-[0.25em] text-rose text-xs font-semibold">Shoppable Reels</p>
+            <h2 class="font-serif text-3xl text-plum font-bold mt-2">Tap a Look, Buy the Products</h2>
+          </div>
+          <a href="videos.html" class="hidden sm:inline text-sm font-semibold text-plum hover:text-rose">View all &rarr;</a>
+        </div>
+        <div id="home-reels" class="grid grid-cols-2 md:grid-cols-4 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- Best sellers -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+      <div class="flex items-end justify-between mb-8">
+        <div>
+          <p class="uppercase tracking-[0.25em] text-rose text-xs font-semibold">Best Sellers</p>
+          <h2 class="font-serif text-3xl text-plum font-bold mt-2">Customer Favourites</h2>
+        </div>
+        <a href="shop.html" class="hidden sm:inline text-sm font-semibold text-plum hover:text-rose">Shop all &rarr;</a>
+      </div>
+      <div id="home-products" class="grid grid-cols-2 md:grid-cols-4 gap-6"></div>
+    </section>
+
+    <!-- Before & After -->
+    <section class="bg-champagne py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+        <p class="uppercase tracking-[0.25em] text-rose text-xs font-semibold">Real Results</p>
+        <h2 class="font-serif text-3xl text-plum font-bold mt-2 mb-8">Drag to See the Difference</h2>
+        <div class="ba-slider" id="ba-slider">
+          <div class="ba-after"><div class="ba-label right">After</div></div>
+          <div class="ba-before"><div class="ba-label left">Before</div></div>
+          <div class="ba-handle"><span>&#8596;</span></div>
+        </div>
+        <p class="text-sm text-gray-500 mt-4">Skin Perfecting Foundation - 8 hour wear, full coverage.</p>
+      </div>
+    </section>
+
+    <!-- Bundles teaser -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+      <div class="rounded-3xl bg-plum text-white p-10 md:p-16 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <p class="uppercase tracking-[0.25em] text-gold text-xs font-semibold">Save up to 25%</p>
+          <h2 class="font-serif text-3xl md:text-4xl font-bold mt-3 mb-4">Build Your Own Bundle</h2>
+          <p class="opacity-80 mb-6">Bridal kits, everyday combos or your personal favourites - mix products and save automatically.</p>
+          <a href="bundles.html" class="btn-gold">Create a Bundle</a>
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+          <div class="h-28 rounded-2xl bg-rose/60 flex items-center justify-center text-sm">Lip</div>
+          <div class="h-28 rounded-2xl bg-blush/80 text-plum flex items-center justify-center text-sm">Face</div>
+          <div class="h-28 rounded-2xl bg-gold/70 flex items-center justify-center text-sm">Eyes</div>
+          <div class="h-28 rounded-2xl bg-champagne/80 text-plum flex items-center justify-center text-sm">Skin</div>
+          <div class="h-28 rounded-2xl bg-rose/40 flex items-center justify-center text-sm">Nails</div>
+          <div class="h-28 rounded-2xl bg-blush flex items-center justify-center text-plum text-sm">Brush</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="border-y border-champagne bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center text-sm">
+        <div><p class="font-semibold text-plum">Cash on Delivery</p><p class="text-gray-500">Pay when it arrives</p></div>
+        <div><p class="font-semibold text-plum">JazzCash & EasyPaisa</p><p class="text-gray-500">Mobile wallets</p></div>
+        <div><p class="font-semibold text-plum">Authentic Products</p><p class="text-gray-500">100% original brands</p></div>
+        <div><p class="font-semibold text-plum">Easy Returns</p><p class="text-gray-500">7 day return policy</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-espresso text-white/80 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 grid md:grid-cols-4 gap-8 text-sm">
+      <div>
+        <p class="font-serif text-2xl text-white font-bold mb-3">LuxeGlow<span class="text-rose">.</span></p>
+        <p>Premium beauty for every shade of you.</p>
+      </div>
+      <div>
+        <p class="font-semibold text-white mb-3">Shop</p>
+        <ul class="space-y-2"><li><a href="shop.html?category=Lips">Lips</a></li><li><a href="shop.html?category=Face">Face</a></li><li><a href="shop.html?category=Skincare">Skincare</a></li><li><a href="bundles.html">Bundles</a></li></ul>
+      </div>
+      <div>
+        <p class="font-semibold text-white mb-3">Help</p>
+        <ul class="space-y-2"><li><a href="track.html">Track Order</a></li><li><a href="account.html">My Account</a></li><li><a href="videos.html">Tutorials</a></li></ul>
+      </div>
+      <div>
+        <p class="font-semibold text-white mb-3">Contact</p>
+        <p>support@luxeglow.pk</p>
+        <p>WhatsApp: +92 300 0000000</p>
+      </div>
+    </div>
+    <div class="border-t border-white/10 text-center text-xs py-4">&copy; 2025 LuxeGlow. All rights reserved.</div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/923000000000?text=Hi%20LuxeGlow%2C%20I%20need%20shade%20help" target="_blank" rel="noopener" class="whatsapp-fab" aria-label="Chat on WhatsApp">
+    <span>WhatsApp</span>
+  </a>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
